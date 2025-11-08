@@ -1,0 +1,132 @@
+{
+  "users": [
+    {
+      "userId": "U001",
+      "name": "Juan Pérez",
+      "email": "juan.perez@example.com",
+      "city": "Bogotá",
+      "password": "Hola1234**"
+    },
+    {
+      "userId": "U002",
+      "name": "María Gómez",
+      "email": "maria.gomez@example.com",
+      "city": "Medellín",
+      "password": "Hola1234**"
+
+    },
+    {
+      "userId": "U003",
+      "name": "Carlos Rodríguez",
+      "email": "carlos.rodriguez@example.com",
+      "city": "Cali",
+      "password": "Hola1234**"
+    },
+    {
+      "userId": "U004",
+      "name": "Laura Martínez",
+      "email": "laura.martinez@example.com",
+      "city": "Barranquilla",
+      "password": "Hola1234**"
+    },
+    {
+      "userId": "U005",
+      "name": "Andrés López",
+      "email": "andres.lopez@example.com",
+      "city": "Cartagena",
+      "password": "Hola1234**"
+    }
+  ],
+  "events": [
+    {
+      "eventId": "E001",
+      "name": "Encuentro de Inteligencia Artificial",
+      "description": "Conversatorio sobre el uso de la IA en empresas colombianas.",
+      "date": "2025-12-05T18:00:00Z",
+      "city": "Bogotá",
+      "createdBy": "U001"
+    },
+    {
+      "eventId": "E002",
+      "name": "Café y Código",
+      "description": "Sesión relajada para programar en grupo mientras se disfruta un café.",
+      "date": "2025-11-20T15:00:00Z",
+      "city": "Medellín",
+      "createdBy": "U002"
+    },
+    {
+      "eventId": "E003",
+      "name": "Caminata Ecológica",
+      "description": "Actividad al aire libre para conectar la tecnología y la naturaleza.",
+      "date": "2025-11-09T08:00:00Z",
+      "city": "Cali",
+      "createdBy": "U003"
+    },
+    {
+      "eventId": "E004",
+      "name": "Taller de Ciencia de Datos",
+      "description": "Introducción práctica al análisis de datos con Python y herramientas libres.",
+      "date": "2026-01-15T17:30:00Z",
+      "city": "Barranquilla",
+      "createdBy": "U004"
+    },
+    {
+      "eventId": "E005",
+      "name": "Noche de Juegos de Mesa",
+      "description": "Espacio para compartir y divertirse con juegos de estrategia y rol.",
+      "date": "2025-11-15T20:00:00Z",
+      "city": "Cartagena",
+      "createdBy": "U005"
+    }
+  ],
+  "registrations": [
+    {
+      "regId": "R001",
+      "eventId": "E001",
+      "userId": "U002",
+      "registeredAt": "2025-10-10T09:15:00Z"
+    },
+    {
+      "regId": "R002",
+      "eventId": "E001",
+      "userId": "U004",
+      "registeredAt": "2025-10-12T08:30:00Z"
+    },
+    {
+      "regId": "R003",
+      "eventId": "E002",
+      "userId": "U001",
+      "registeredAt": "2025-10-22T10:00:00Z"
+    },
+    {
+      "regId": "R004",
+      "eventId": "E002",
+      "userId": "U005",
+      "registeredAt": "2025-10-25T09:45:00Z"
+    },
+    {
+      "regId": "R005",
+      "eventId": "E003",
+      "userId": "U002",
+      "registeredAt": "2025-10-28T12:00:00Z"
+    },
+    {
+      "regId": "R006",
+      "eventId": "E004",
+      "userId": "U001",
+      "registeredAt": "2025-11-02T14:10:00Z"
+    },
+    {
+      "regId": "R007",
+      "eventId": "E004",
+      "userId": "U003",
+      "registeredAt": "2025-11-05T10:30:00Z"
+    },
+    {
+      "regId": "R008",
+      "eventId": "E005",
+      "userId": "U004",
+      "registeredAt": "2025-11-06T20:00:00Z"
+    }
+  ]
+}
