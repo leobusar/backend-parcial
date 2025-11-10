@@ -1,6 +1,7 @@
 {
   "users": [
     {
+      "id": "U001",
       "userId": "U001",
       "name": "Juan Pérez",
       "email": "juan.perez@example.com",
@@ -8,6 +9,7 @@
       "password": "Hola1234**"
     },
     {
+      "id": "U002",
       "userId": "U002",
       "name": "María Gómez",
       "email": "maria.gomez@example.com",
@@ -16,6 +18,7 @@
 
     },
     {
+      "id": "U003",
       "userId": "U003",
       "name": "Carlos Rodríguez",
       "email": "carlos.rodriguez@example.com",
@@ -23,6 +26,7 @@
       "password": "Hola1234**"
     },
     {
+      "id": "U004",
       "userId": "U004",
       "name": "Laura Martínez",
       "email": "laura.martinez@example.com",
@@ -30,6 +34,7 @@
       "password": "Hola1234**"
     },
     {
+      "id": "U005",
       "userId": "U005",
       "name": "Andrés López",
       "email": "andres.lopez@example.com",
@@ -39,6 +44,7 @@
   ],
   "events": [
     {
+      "id": "E001",
       "eventId": "E001",
       "name": "Encuentro de Inteligencia Artificial",
       "description": "Conversatorio sobre el uso de la IA en empresas colombianas.",
@@ -48,6 +54,7 @@
     },
     {
       "eventId": "E002",
+      "id": "E002",
       "name": "Café y Código",
       "description": "Sesión relajada para programar en grupo mientras se disfruta un café.",
       "date": "2025-11-20T15:00:00Z",
@@ -56,6 +63,7 @@
     },
     {
       "eventId": "E003",
+      "id": "E003",
       "name": "Caminata Ecológica",
       "description": "Actividad al aire libre para conectar la tecnología y la naturaleza.",
       "date": "2025-11-09T08:00:00Z",
@@ -64,6 +72,7 @@
     },
     {
       "eventId": "E004",
+      "id": "E004",
       "name": "Taller de Ciencia de Datos",
       "description": "Introducción práctica al análisis de datos con Python y herramientas libres.",
       "date": "2026-01-15T17:30:00Z",
@@ -72,6 +81,7 @@
     },
     {
       "eventId": "E005",
+      "id": "E005",
       "name": "Noche de Juegos de Mesa",
       "description": "Espacio para compartir y divertirse con juegos de estrategia y rol.",
       "date": "2025-11-15T20:00:00Z",
