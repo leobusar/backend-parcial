@@ -27,7 +27,7 @@ app.use((req, res, next) => {
         message: "Method not allowed.",
       });
   } else {
-    if (req.path === "/login" && req.method === "POST") {
+    if ((req.path === "/login" || req.path === "/register") && req.method === "POST") {
       getToken(req, res);
     }
     isAuthorized(req, res, next);
