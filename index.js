@@ -67,6 +67,7 @@ function getToken(req, res) {
   );
   if (user) {
     const payload = {
+      id: user.userId,
       email: user.email,
       name: user.name,
       check: true,
